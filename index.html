@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>see if you can get into my phone</title>
+<title>One last thing, for you only</title>
 <meta name="claude:search" content="An interactive story told through a pretend iPhone. You tap the dark phone, swipe up the lock screen, guess a passcode, then scroll through a pink iMessage chat one message at a time, ending with a chess-queen scene, a typed quote and two notifications.">
-<meta name="description" content="see if you can get into my phone">
+<meta name="description" content="nice to use 🎧 in a quiet place, 20 min">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://husseinaqeed.github.io/katianotes/">
-<meta property="og:title" content="see if you can get into my phone">
-<meta property="og:description" content="🎧 best with sound">
+<meta property="og:title" content="One last thing, for you only">
+<meta property="og:description" content="nice to use 🎧 in a quiet place, 20 min">
 <meta property="og:image" content="https://husseinaqeed.github.io/katianotes/og.jpg">
 <meta property="og:image:width" content="678"><meta property="og:image:height" content="678">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="see if you can get into my phone">
+<meta name="twitter:title" content="One last thing, for you only">
 <meta name="twitter:image" content="https://husseinaqeed.github.io/katianotes/og.jpg">
 <meta name="theme-color" content="#1f4d2b">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -306,7 +306,7 @@ function onDown(el,fn){el.addEventListener('wheel',e=>{if(e.deltaY>20)fn('w');},
   el.addEventListener('touchend',e=>{if(y!==null&&y-e.changedTouches[0].clientY>30)fn('t');y=null;},{passive:true});}
 
 /* ---------- 1 OFF ---------- */
-async function typePhrase(){const my=gen,s='see if you can get into my phone',T=$('phT');T.textContent='';$('phC').classList.remove('hide');$('phrase').classList.add('on');
+async function typePhrase(){const my=gen,s='One last thing, for you only',T=$('phT');T.textContent='';$('phC').classList.remove('hide');$('phrase').classList.add('on');
   await wait(500);for(const ch of s){if(my!==gen)return;T.textContent+=ch;await wait(ch===' '?95:62);}await wait(1400);$('phC').classList.add('hide');}
 typePhrase();
 $('screen').addEventListener('click',()=>{if(scene==='off')toLock();});
